@@ -1,0 +1,10 @@
+name: ara3692
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cartography & Map Making Bearing & Waypoint Calculator — works bearings for map sheets from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3692, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3692:
+    main: src/main.cr
